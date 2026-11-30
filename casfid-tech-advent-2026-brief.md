@@ -47,26 +47,26 @@
 
 **Hard rule:** **9–10 Dec** (Doors **7 → 8**) = **Secrets** then **AI paste** (consecutive weekdays, that order).
 
-**18 weekdays:** Your curated set + **3 Covey habits**; **23 Dec** = CI supply-chain incident (replaces holiday handoff).
+**18 weekdays:** Your curated set + **3 Covey habits**; **CI supply-chain** = Door **15** (21 Dec); **23–24 Dec** = Sharpen + close.
 
 | Door | Date | Title (Slack) | Hook / angle | *Try this today* | Length |
 |------|------|---------------|--------------|----------------|--------|
-| **1** | Tue 1 Dec | Welcome to Tech Advent | Meta: hooks, humor, links at end, pinned index | Skim pinned index; pick ~1 door/week | Short |
+| **1** | Tue 1 Dec | Welcome to Tech Advent | Meta: hooks, humor, links at end; **Confluence** index | Open Confluence index; pick ~1 door/week | Short |
 | **2** | Wed 2 Dec | Be proactive | **Covey Habit 1** — respondability vs “that’s just how it is” | Fix **one** small thing you’ve been blaming on “process” that you can change today | Short |
 | **3** | Thu 3 Dec | Social engineering — one red flag | **Scattered Spider–style (2024):** urgency, MFA fatigue, fake IT | Verify urgent asks in a **second channel** before click/approve | News |
-| **4** | Fri 4 Dec | Definition of done | Scenario: “merged” ≠ shippable | Add **one line** to current task DoD | Short |
+| **4** | Fri 4 Dec | Definition of done | Scenario: “merged” ≠ shippable | Add **outcome + evidence** DoD lines on active ticket (pairs with Door 6) | Short |
 | **5** | Mon 7 Dec | Passwords, MFA & infostealers | **Snowflake / UNC5537 (2024):** infostealers, MFA off | Enable **app-based MFA** on top work login | News |
-| **6** | Tue 8 Dec | How to test | Scenario: bug in prod that “had no tests” | Add **one** test (or manual check) for the riskiest path you touched this week | Medium |
+| **6** | Tue 8 Dec | How to test | Happy path / regression (pairs with Door 4 DoD) | Write **happy path + one fail + one regression** for current ticket; run happy path before merge | Medium |
 | **7** | Wed 9 Dec | Secrets — not in chat/repos | **GhostAction (Sep 2025):** **~3,325** secrets exfiltrated via malicious GitHub Actions | Scan or review one repo for **hardcoded secrets**; check recent workflow file changes | News |
-| **8** | Thu 10 Dec | AI — what not to paste into LLMs | **Cyberhaven / LayerX (2024):** code & internal data pasted to consumer AI | Redact or delete one risky **personal** AI thread with work snippets | News |
+| **8** | Thu 10 Dec | AI — what not to paste into LLMs | **Cyberhaven / LayerX (2024):** paste **or whole-repo** context (`.env`, keys) | Scope agent to folder; scan for secrets (Door 7); clear old personal AI chats | News |
 | **9** | Fri 11 Dec | Async update clarity | Scenario: wall-of-text thread | Post **headline + 3 bullets + “I need: …”** | Short |
-| **10** | Mon 14 Dec | AI — verify before ship | Hallucinated deps/commands (2024 enterprise reports) | **Verify** one AI-suggested command/package against official docs before run | Medium |
-| **11** | Tue 15 Dec | Password managers, GitHub & reporting | **1Password (Nov 2026):** employee **GitHub** → malicious deploy → customer metadata; vaults safe; **phishing** risk + report near-misses | Treat vendor recovery/invite emails as hostile; **report** weird GitHub/phish (internal channel) | News |
+| **10** | Mon 14 Dec | AI — verify before ship | **Slopsquatting / agent skills** — hallucinated packages & commands | **Verify** one AI-suggested command/package before run (registry, official docs) | Medium |
+| **11** | Tue 15 Dec | When the password manager gets hit via GitHub | **1Password (Nov 2026):** employee **GitHub** → malicious deploy → customer metadata; vaults safe; **phishing** risk + report near-misses | Treat vendor recovery/invite emails as hostile; **report** weird GitHub/phish (internal channel) | News |
 | **12** | Wed 16 Dec | AI — agentic engineering | **Many agents, one goal** — dev (code, QA, review, tests) or marketing (copy, design, mail, tracking); **Grok** as example | Sketch **3 roles** + handoffs for one real task; run **one** role in an agent today | Medium |
-| **13** | Thu 17 Dec | Synergize — better together | **Covey Habit 6** — team > solo heroics | On one task, **pair or review** with another dev instead of solo merge | Short |
+| **13** | Thu 17 Dec | Synergize — better together | **Covey Habit 6** — team > solo heroics; ties to Door 12 roles | Add **second voice** (agent role or async human) on one task you’d solo-ship | Short |
 | **14** | Fri 18 Dec | AI — the book, the teacher (learn) | Learn *with* AI without outsourcing understanding | **Explain-back** prompt: “quiz me, then correct gaps” on one topic | Medium |
 | **15** | Mon 21 Dec | The PR that steals your CI secrets | **wfx-loot (Nov 2026):** **`docs: dependency audit notes`**, **~4,837** hijacked accounts, **~1,800+** repos ran stealer, deleted runs | Search org for **`wfx-docs`** / that PR title; **rotate** secrets reachable from Actions if unsure | News |
-| **16** | Tue 22 Dec | AI — how to doc | Docs models (and humans) can use: structure, ownership | Add **one** README section: context, how to run, who owns it | Medium |
+| **16** | Tue 22 Dec | AI — how to doc | Docs as context for humans **and** agents; **Google style + Diátaxis** | Run **documentation prompt** on one repo/service; verify facts before commit | Medium |
 | **17** | Wed 23 Dec | Sharpen the saw | **Covey Habit 7** — renewal before holidays | Block **30 min** for learning or rest **without guilt** | Short |
 | **18** | Thu 24 Dec | Great festivities & one habit | Close — warm sign-off | Pick **one** door to keep in January; happy end-of-year festivities | Short |
 
@@ -97,7 +97,7 @@
 | 5 | Mandiant UNC5537; Snowflake MFA guidance |
 | 7 | GitGuardian GhostAction; GitHub secret scanning blog |
 | 8 | Cyberhaven Q2 2024; internal AI policy link |
-| 10 | OWASP LLM / Netskope AI DLP |
+| 10 | Aikido slopsquatting & agent-skills posts; OWASP Top 10 for LLM apps |
 | 11 | 1Password Nov 2026 blog; BleepingComputer; clickjacking (optional); **internal security report** |
 | 15 | Aikido wfx-loot; BleepingComputer / The Hacker News (Nov 2026); StepSecurity WFX Phantom |
 
@@ -114,7 +114,7 @@ Slack Door 1 links here; expand per-door sections on Confluence as you publish.
 
 1. [x] Teammate feedback on tone & structure
 2. [x] Approve editorial index (this table)
-3. [ ] Draft all 18 in v2 template; verify incident facts + links
+3. [x] Draft all 18 in v2 template; [ ] verify incident facts + links
 4. [ ] Add internal links (MFA, AI policy, security report) on doors 5, 8, 11
 5. [ ] Schedule 09:00 Madrid in `#casfid-tech-all`
 6. [ ] 1 Dec: Door 1 + Confluence index linked

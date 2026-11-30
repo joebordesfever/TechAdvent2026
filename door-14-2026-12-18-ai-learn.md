@@ -34,7 +34,6 @@ No repo paste unless it’s public-safe or heavily redacted (Door 8).
 • [Feynman technique with AI (explain-back workflow)](https://easygoingnerd.com/blog/how-to-use-ai-to-learn/)
 • [Copy-paste **Socratic / Feynman tutor prompts** (ChatGPT, Claude, Gemini, **Grok**)](https://teach.rushilchopra.com/)
 • [“Now you tutor the AI” (Feynman activity)](https://libguides.okanagan.bc.ca/c.php?g=743006&p=5391250)
-• [Video — Feynman + Socratic with AI](https://www.youtube.com/watch?v=__hHUaKJdus)
 ```
 
 ---

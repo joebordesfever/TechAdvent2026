@@ -30,7 +30,7 @@ Goal: **one artifact improved** by a viewpoint that isn’t your first draft.
 
 *Further reading*
 • [AI in the loop](https://www.forbes.com/councils/forbestechcouncil/2026/08/18/human-in-the-loop-is-no-longer-enough-ai-in-the-loop-is-the-future/)
-• [Teamwork](https://youtu.be/eDkpVwrhYfo?si=y6ToEmDNfL9dlfkP)
+• [Soar together](https://youtu.be/eDkpVwrhYfo?si=y6ToEmDNfL9dlfkP)
 ```
 
 ---

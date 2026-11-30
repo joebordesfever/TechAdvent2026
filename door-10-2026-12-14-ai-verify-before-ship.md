@@ -24,7 +24,7 @@ Take **one** AI-generated **command, dependency name, or config snippet** you we
 
 *Further reading*
 • [Aikido — slopsquatting](https://www.aikido.dev/blog/slopsquatting-ai-package-hallucination-attacks) (AI package hallucinations)
-• Aikido — agent skills & hallucinated `npx` commands (2026): https://www.aikido.dev/blog/agent-skills-spreading-hallucinated-npx-commands
+• [Aikido — agent skills & hallucinated `npx` commands (2026)](https://www.aikido.dev/blog/agent-skills-spreading-hallucinated-npx-commands)
 • [OWASP — Top 10 for LLM applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
 ```
 

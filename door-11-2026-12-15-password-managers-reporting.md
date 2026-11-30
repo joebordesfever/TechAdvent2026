@@ -1,4 +1,6 @@
-# Door 11 — Tue 15 Dec 2026 · Password managers, GitHub & reporting
+# Door 11 — Tue 15 Dec 2026 · When the password manager gets hit via GitHub
+
+**Index title (Confluence / runbook):** Password managers, GitHub & reporting — Slack headline below.
 
 **Channel:** `#casfid-tech-all`  
 **Send:** 09:00 Europe/Madrid (scheduled)  

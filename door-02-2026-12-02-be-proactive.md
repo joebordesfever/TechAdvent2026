@@ -1,7 +1,8 @@
 # Door 2 — Wed 2 Dec 2026 · Be proactive
 
-**Channel:** `#casfid-tech-all`  
+**Channel:** `#casfid-tech-all`
 **Send:** 09:00 Europe/Madrid (scheduled)
+**Index:** https://casfidtech.atlassian.net/wiki/x/FwCgaQ
 
 ---
 
@@ -18,7 +19,7 @@ Pick **one** small thing you’ve blamed on “process” or “someone else’s
 
 *How to do better*
 • Circle of influence: fix what’s in yours first; escalate what isn’t, with a concrete ask.
-• “I’ll wait until Q1” is a choice, go to the gym today, no need to wait for January.
+• “I’ll wait until Q1” is a choice. A small nudge **today** still counts—you don’t need January to start. Go to the gym today.
 • Security and AI tips this month only help if we act on them; today is the warm-up.
 
 *Further reading*

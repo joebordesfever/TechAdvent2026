@@ -23,7 +23,7 @@ On **one** repo or service you touch often, paste this **documentation prompt** 
 
 *How to do better*
 • Put **run paths** next to code—not only in Confluence—so agents with repo scope see them (Door 8: no secrets in those snippets).
-• LLM models are trained in human readable documentation, they are good at it, so write for humans, we aren't good at reading their docs.
+• LLMs are good at human-readable docs (they are trained on them); write for humans—and verify (Door 10).
 • **Diátaxis:** don’t mix tutorial prose with reference tables in one page—split or label clearly.
 • Door 12: a **docs agent role** in the pipeline after code, before merge.
 • Outdated doc worse than none—**date stamp** or delete.
